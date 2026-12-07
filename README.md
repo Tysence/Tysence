@@ -1,3 +1,16 @@
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=32&duration=3000&pause=1000&color=00E5A0&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+Tysence.;Building+things+that+matter.;Always+learning.+Always+evolving." alt="Typing SVG" /><br/><img src="https://capsule-render.vercel.app/api?type=blur&color=0:0F172A,100:064E3B&height=120&section=header" width="100%" /><br/>Create. Experiment. Evolve.
+<div align="center">
 
-<br/><img src="https://github-readme-stats.vercel.app/api?username=Tysence&show_icons=true&theme=transparent&hide_border=true&title_color=00E5A0&icon_color=00E5A0&text_color=94A3B8" /><br/><img src="https://github-readme-streak-stats.herokuapp.com/?user=Tysence&theme=transparent&hide_border=true&ring=00E5A0&fire=00E5A0&currStreakLabel=00E5A0" /><br/><img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,100:0F172A&height=100&section=footer" width="100%" /></div>
+  <!-- Static bold text with animated surroundings -->
+  <img src="./header.svg" alt="It's Tysence - Full Stacked Developer" width="100%" />
+
+  <br />
+
+  <!-- Pixel art adventure banner loaded from your repo -->
+  <img src="./assets/adventure.png" alt="Pixel Art Adventure" width="100%" />
+
+  <br /><br />
+
+  <!-- Two-transition animated typing text -->
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&duration=3000&pause=1000&color=FACC15&center=true&vCenter=true&width=650&lines=Welcome+to+my+little+corner;Building+the+journey" alt="Welcome to my little corner | Building the journey" />
+
+</div>
